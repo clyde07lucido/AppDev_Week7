@@ -1,0 +1,49 @@
+name: smart_dashboard
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  material_ui: ^1.11.1
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^2.0.0
+  intl: ^0.20.3
+  timezone: ^0.11.2
+  http: ^1.6.0
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+  device_info_plus: ^13.3.0
+  image_picker: ^1.1.2
+  sensors_plus: ^7.1.1
+
+  # Week 6 - Mobile Device Services and Cloud-Connected Dashboard
+  geolocator: ^14.0.2
+  google_maps_flutter: ^2.12.0
+  url_launcher: ^6.3.1
+  firebase_core: ^5.1.0
+  cloud_firestore: ^7.1.0
+  flutter_local_notifications: ^22.2.0
+  local_auth: ^3.0.2
+
+  # Week 7 - Connectivity Monitoring
+  connectivity_plus: ^6.1.5
+
+  # Week 7 - Optional AR Campus Tour Extension
+  ar_flutter_plugin_plus: ^1.1.3
+  mobile_scanner: ^7.5.0
+  qr_flutter: ^4.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/LPU_CAVITE.png
