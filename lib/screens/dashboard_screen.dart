@@ -656,19 +656,6 @@ class _DashboardScreenState extends State<DashboardScreen> with WidgetsBindingOb
 
             const SizedBox(height: 20),
 
-            const SectionTitle('Cloud Tasks'),
-            Card(
-              child: ListTile(
-                leading: const IconBadge(Icons.cloud_sync),
-                title: const Text('Cloud Task Manager'),
-                subtitle: const Text('Add, edit and delete tasks synced with Firebase'),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () => openPage(const CloudScreen()),
-              ),
-            ),
-
-            const SizedBox(height: 20),
-
             // Last Sync Time = "Last Updated" in this Sync Status card.
             const SectionTitle('Sync Status'),
 
